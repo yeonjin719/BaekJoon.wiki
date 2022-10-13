@@ -1,1 +1,1 @@
-Welcome to the Yeonjin_portfolio wiki!
+Welcome to the BaekJoon wiki!
